@@ -1,0 +1,19 @@
+2026-12-01 17:26:47,248 | INFO | Organizing C:\Users\Mamatha\OneDrive\Desktop\test_folder (dry run: True)
+2026-12-01 17:26:47,250 | INFO | [DRY RUN] Would move backup.zip -> Archives/
+2026-12-01 17:26:47,251 | INFO | [DRY RUN] Would move data.xyz -> Others/
+2026-12-01 17:26:47,251 | INFO | [DRY RUN] Would move notes.txt -> Documents/
+2026-12-01 17:26:47,252 | INFO | [DRY RUN] Would move photo.jpg -> Images/
+2026-12-01 17:26:47,252 | INFO | [DRY RUN] Would move script.py -> Code/
+2026-12-01 17:26:47,252 | INFO | [DRY RUN] Would move video.mp4 -> Videos/
+2026-12-01 17:26:47,253 | INFO | ========================================
+2026-12-01 17:26:47,254 | INFO | DRY RUN SUMMARY
+2026-12-01 17:26:47,254 | INFO | ========================================
+2026-12-01 17:26:47,254 | INFO |   Documents  1 file(s)
+2026-12-01 17:26:47,255 | INFO |   Images     1 file(s)
+2026-12-01 17:26:47,255 | INFO |   Videos     1 file(s)
+2026-12-01 17:26:47,256 | INFO |   Archives   1 file(s)
+2026-12-01 17:26:47,256 | INFO |   Code       1 file(s)
+2026-12-01 17:26:47,256 | INFO |   Others     1 file(s)
+2026-12-01 17:26:47,258 | INFO | Total files to relocate: 6
+2026-12-01 17:26:47,258 | INFO | Errors: 0
+2026-12-01 17:26:47,259 | INFO | ========================================
